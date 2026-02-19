@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+@import "leaflet/dist/leaflet.css";
+
+@plugin '@tailwindcss/typography';
+@plugin '@tailwindcss/forms';
+
+
+/* Leaflet overrides */
